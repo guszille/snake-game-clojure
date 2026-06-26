@@ -1,0 +1,27 @@
+# Clojure CLI / tools.deps
+.cpcache/
+.clj-kondo/.cache/
+.lsp/.cache/
+
+# Build output
+target/
+classes/
+*.jar
+*.class
+
+# REPL / nREPL
+.nrepl-port
+.rebel_readline_history
+
+# Leiningen (in case it's ever used)
+.lein-repl-history
+.lein-deps-sum
+.lein-failures
+pom.xml.asc
+
+# Editor / OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+*~
